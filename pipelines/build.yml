@@ -1,0 +1,10 @@
+# Contoso build pipeline (Azure Pipelines) - owned by the platform team
+trigger:
+  - main
+pool:
+  vmImage: ubuntu-latest
+jobs:
+  - job: build
+    steps:
+      - script: python -m pytest
+        displayName: Run tests
