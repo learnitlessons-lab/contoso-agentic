@@ -30,7 +30,7 @@ jobs:
           pytest --cov=src --cov-report=term-missing --cov-report=xml:coverage.xml --junitxml=test-results/junit.xml
 
       - name: Publish test results
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v3
         if: always()
         with:
           name: Pytest results
